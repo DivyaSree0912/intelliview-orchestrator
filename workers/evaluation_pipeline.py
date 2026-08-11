@@ -548,7 +548,7 @@ Job Description:
 {job_description}
 """
 
-    response = gemini_generate(prompt)
+    response, _usage = gemini_generate(prompt)
 
     if not response:
         raise RuntimeError("Gemini returned an empty response")
